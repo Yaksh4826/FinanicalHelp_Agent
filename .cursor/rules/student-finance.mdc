@@ -1,0 +1,22 @@
+---
+alwaysApply: true
+description: Student Financial Planning Agent architecture and style
+---
+# Student Financial Planning Agent Rules
+- Use the core files: [models.py](mdc:models.py), [agents.py](mdc:agents.py), [tasks.py](mdc:tasks.py), [crew.py](mdc:crew.py), and [run.py](mdc:run.py).
+- Keep `StudentProfile` as the single source of truth for student data.
+- Agents must use the `Agent`, `Task`, and `Crew` classes from CrewAI with the `gpt-4o-mini` model.
+- Tasks must chain sequentially using `context=[previous_task]` to pass results.
+- Treat all money as **monthly CAD** and mention units in prompts and outputs.
+- Stay synchronous (no async). Print progress messages with emoji prefixes in the CLI.
+---
+alwaysApply: true
+description: Student Financial Planning Agent architecture and style
+---
+# Student Financial Planning Agent Rules
+- Use the core files: [models.py](mdc:models.py), [agents.py](mdc:agents.py), [tasks.py](mdc:tasks.py), [crew.py](mdc:crew.py), and [run.py](mdc:run.py).
+- Keep `StudentProfile` as the single source of truth for student data.
+- Agents must use the `Agent`, `Task`, and `Crew` classes from CrewAI with the `gpt-4o-mini` model.
+- Tasks must chain sequentially using `context=[previous_task]` to pass results.
+- Treat all money as **monthly CAD** and mention units in prompts and outputs.
+- Stay synchronous (no async). Print progress messages with emoji prefixes in the CLI.
